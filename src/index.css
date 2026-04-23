@@ -1,0 +1,88 @@
+:root {
+  --bg-top: #fff7da;
+  --bg-bottom: #f2f3e6;
+  --surface: rgba(255, 253, 244, 0.84);
+  --surface-strong: #fffdf6;
+  --surface-olive: rgba(110, 129, 54, 0.12);
+  --surface-yellow: rgba(244, 198, 77, 0.14);
+  --text: #243014;
+  --text-soft: #5b6642;
+  --border: rgba(69, 84, 24, 0.12);
+  --yellow: #f4c64d;
+  --yellow-deep: #dcab26;
+  --olive: #6d8233;
+  --olive-deep: #425223;
+  --white: #ffffff;
+  --shadow-lg: 0 28px 70px rgba(82, 70, 18, 0.14);
+  --shadow-md: 0 18px 40px rgba(78, 66, 16, 0.12);
+  --shadow-sm: 0 10px 24px rgba(78, 66, 16, 0.08);
+  --radius-xl: 32px;
+  --radius-lg: 24px;
+  --radius-md: 18px;
+  --container: 1200px;
+  color: var(--text);
+  font-family: 'Manrope', sans-serif;
+  font-size: 16px;
+  line-height: 1.6;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  background:
+    radial-gradient(circle at top left, rgba(255, 255, 255, 0.65), transparent 35%),
+    radial-gradient(circle at top right, rgba(244, 198, 77, 0.22), transparent 32%),
+    linear-gradient(180deg, var(--bg-top) 0%, var(--bg-bottom) 100%);
+}
+
+body,
+button,
+input,
+select,
+textarea {
+  color: var(--text);
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+::selection {
+  background: rgba(244, 198, 77, 0.35);
+}

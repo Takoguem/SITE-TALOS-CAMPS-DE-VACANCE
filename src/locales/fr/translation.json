@@ -1,0 +1,394 @@
+{
+  "meta": {
+    "pageTitle": "Camps de Vacances Talos",
+    "description": "Camps de Vacances Talos propose un camp multilingue, créatif et rassurant pour les familles, du lundi au vendredi de 8h à 17h.",
+    "siteName": "Camps de Vacances Talos",
+    "siteTagline": "Un camp multilingue pour apprendre, jouer et grandir",
+    "switchLanguage": "Changer de langue",
+    "primaryNavigation": "Navigation principale",
+    "skipToContent": "Aller au contenu principal"
+  },
+  "nav": {
+    "home": "Accueil",
+    "about": "À propos",
+    "program": "Programme",
+    "info": "Infos",
+    "extras": "Activités extra",
+    "partners": "Partenaires",
+    "launch": "Première édition",
+    "gallery": "Galerie",
+    "faq": "FAQ",
+    "contact": "Contact"
+  },
+  "homeOverview": {
+    "eyebrow": "Découvrir le camp",
+    "title": "Toutes les informations utiles en un seul endroit",
+    "description": "Explorez les différentes rubriques pour découvrir le programme, les informations pratiques, la galerie et les contacts avant l'inscription.",
+    "cta": "Découvrir"
+  },
+  "hero": {
+    "eyebrow": "Un été structuré, joyeux et rassurant",
+    "title": "Le camp qui rassure les parents et enthousiasme les enfants",
+    "description": "Les Camps de Vacances Talos proposent des journées équilibrées entre sport, créativité, nature et découvertes, dans un cadre chaleureux où chaque enfant trouve sa place.",
+    "primaryCta": "Voir le programme",
+    "secondaryCta": "Nous contacter",
+    "imageAlt": "Illustration d'enfants en camp de vacances devant des tentes, des arbres et des montagnes",
+    "floatingCard": {
+      "title": "Inscriptions ouvertes",
+      "value": "22 juin",
+      "text": "Recevez le dossier complet et les options d'accueil en quelques minutes."
+    },
+    "stats": [
+      {
+        "value": "22 juin",
+        "label": "Ouverture de la saison"
+      },
+      {
+        "value": "8h - 17h",
+        "label": "Amplitude simple à retenir"
+      },
+      {
+        "value": "Lundi - vendredi",
+        "label": "Un rythme régulier pour les familles"
+      }
+    ],
+    "highlights": [
+      {
+        "title": "Encadrement attentionné",
+        "text": "Une équipe présente, rassurante et disponible pour accompagner chaque enfant avec bienveillance."
+      },
+      {
+        "title": "Journées équilibrées",
+        "text": "Des moments actifs, créatifs et calmes pour garder de l'énergie et du plaisir du matin au soir."
+      },
+      {
+        "title": "Organisation pratique",
+        "text": "Des horaires clairs et des options d'arrivée ou de départ pour simplifier la vie des parents."
+      }
+    ]
+  },
+  "about": {
+    "eyebrow": "À propos",
+    "title": "Un camp pensé pour grandir en confiance",
+    "description": "Talos a été imaginé pour offrir aux enfants un environnement stimulant et rassurant, où les familles savent exactement comment la journée se déroule et ce que leur enfant y vit.",
+    "cards": [
+      {
+        "title": "Notre mission",
+        "text": "Créer un été riche de découvertes, d'amitiés et de confiance en soi dans un cadre clair, sécurisé et joyeux."
+      },
+      {
+        "title": "Nos valeurs",
+        "text": "Nous avançons avec une pédagogie simple, positive et très attentive aux besoins du groupe.",
+        "items": [
+          "Écoute active et respect du rythme de chaque enfant",
+          "Encouragement, coopération et autonomie",
+          "Lien de confiance entre l'équipe et les familles"
+        ]
+      },
+      {
+        "title": "Nos objectifs",
+        "text": "Chaque semaine vise un bel équilibre entre progression, curiosité et plaisir partagé.",
+        "items": [
+          "Bouger, créer et explorer chaque jour",
+          "Renforcer la communication en français et en anglais",
+          "Faire naître des souvenirs positifs et durables"
+        ]
+      }
+    ]
+  },
+  "program": {
+    "eyebrow": "Programme",
+    "title": "Des journées variées pour apprendre sans pression",
+    "description": "Le programme Talos alterne activités physiques, temps calmes, ateliers pratiques et explorations afin de garder les enfants engagés toute la semaine.",
+    "activities": [
+      {
+        "key": "sport",
+        "title": "Sport",
+        "description": "Jeux collectifs, coordination, énergie et esprit d'équipe."
+      },
+      {
+        "key": "art",
+        "title": "Art",
+        "description": "Peinture, dessin, bricolage et expression visuelle."
+      },
+      {
+        "key": "nature",
+        "title": "Nature",
+        "description": "Découverte du vivant, observation et activités au grand air."
+      },
+      {
+        "key": "exploration",
+        "title": "Exploration",
+        "description": "Petites missions, orientation et curiosité du terrain."
+      },
+      {
+        "key": "studies",
+        "title": "Études",
+        "description": "Moments d'apprentissage ludiques et consolidation douce."
+      },
+      {
+        "key": "rest",
+        "title": "Sieste",
+        "description": "Temps calme, lecture ou repos selon les besoins."
+      },
+      {
+        "key": "games",
+        "title": "Jeux",
+        "description": "Défis d'équipe, logique, mémoire et imagination."
+      },
+      {
+        "key": "workshops",
+        "title": "Ateliers",
+        "description": "Fabrication, manipulation et activités concrètes."
+      }
+    ]
+  },
+  "info": {
+    "eyebrow": "Informations",
+    "title": "Un cadre simple et lisible pour les familles",
+    "description": "Les horaires et repères essentiels sont pensés pour permettre aux parents d'anticiper facilement l'organisation de la semaine.",
+    "cards": [
+      {
+        "label": "Date",
+        "value": "22 juin"
+      },
+      {
+        "label": "Jours",
+        "value": "Lundi → vendredi"
+      },
+      {
+        "label": "Horaires",
+        "value": "8h - 17h"
+      }
+    ],
+    "optionsTitle": "Options pratiques pour le quotidien",
+    "optionsDescription": "Deux solutions supplémentaires permettent d'adapter l'accueil au rythme des familles.",
+    "options": [
+      {
+        "title": "Dépôt anticipé",
+        "description": "Accueil en douceur avant le début des activités pour simplifier les matinées chargées."
+      },
+      {
+        "title": "Récupération tardive",
+        "description": "Temps encadré en fin de journée pour laisser plus de flexibilité après le travail."
+      }
+    ]
+  },
+  "extras": {
+    "eyebrow": "Activités extra",
+    "title": "Des temps forts qui donnent envie de revenir",
+    "description": "En plus du rythme quotidien, Talos prévoit des moments spéciaux pour nourrir la curiosité, l'émerveillement et l'esprit de groupe.",
+    "items": [
+      {
+        "title": "Excursions",
+        "text": "Des sorties guidées pour découvrir un lieu, un paysage ou une activité hors du cadre habituel.",
+        "points": [
+          "Observation, orientation et petits défis en équipe",
+          "Temps de discussion pour partager ce qui a été découvert",
+          "Rythme adapté pour rester agréable à vivre"
+        ]
+      },
+      {
+        "title": "Sorties découvertes",
+        "text": "Des moments organisés pour ouvrir les enfants à de nouvelles pratiques culturelles, sportives ou créatives.",
+        "points": [
+          "Format convivial et sécurisé",
+          "Lien direct avec les thèmes de la semaine",
+          "Souvenirs concrets à raconter à la maison"
+        ]
+      }
+    ]
+  },
+  "partners": {
+    "eyebrow": "Partenaires",
+    "title": "Un accompagnement utile au-delà du camp",
+    "description": "Talos s'appuie sur des intervenants et services complémentaires pour enrichir l'expérience et répondre aux besoins des familles.",
+    "cards": [
+      {
+        "title": "Cours de langues",
+        "text": "Des apports vivants et progressifs pour pratiquer dans un cadre naturel.",
+        "items": [
+          "Français",
+          "Anglais"
+        ]
+      },
+      {
+        "title": "Sciences et culture générale",
+        "text": "Des activités qui donnent du sens, suscitent des questions et développent la curiosité."
+      },
+      {
+        "title": "Transport enfants football",
+        "text": "Un service pratique pour accompagner les déplacements liés aux activités football quand cela est nécessaire."
+      }
+    ]
+  },
+  "launch": {
+    "eyebrow": "Première édition",
+    "title": "Un lancement construit avec sérieux et clarté",
+    "description": "Comme il s'agit de la toute première édition, nous préférons partager des engagements concrets plutôt que des témoignages artificiels.",
+    "cards": [
+      {
+        "title": "Petits groupes, suivi réel",
+        "text": "Cette première édition est pensée pour garder une vraie qualité d'encadrement et une attention visible pour chaque enfant.",
+        "items": [
+          "Accueil attentif dès l'arrivée",
+          "Observation du rythme de chaque enfant",
+          "Communication simple avec les familles"
+        ]
+      },
+      {
+        "title": "Contact direct avec les parents",
+        "text": "Nous misons sur un lien clair et humain dès le départ afin que les familles sachent à qui parler et comment obtenir une réponse rapide.",
+        "items": [
+          "Réponse par téléphone ou email",
+          "Informations pratiques faciles à suivre",
+          "Échanges utiles avant l'inscription"
+        ]
+      },
+      {
+        "title": "Programme pilote déjà structuré",
+        "text": "Même en première édition, la semaine repose sur un cadre clair, des activités variées et une organisation lisible pour les parents.",
+        "items": [
+          "Journées équilibrées entre énergie et calme",
+          "Repères stables du lundi au vendredi",
+          "Progression pensée pour rassurer les familles"
+        ]
+      }
+    ],
+    "note": {
+      "eyebrow": "Notre approche",
+      "title": "Une première édition, oui. Une improvisation, non.",
+      "text": "Talos démarre avec une ambition simple : offrir dès la première saison une expérience sérieuse, chaleureuse et facile à vivre pour les parents comme pour les enfants."
+    }
+  },
+  "gallery": {
+    "eyebrow": "Galerie",
+    "title": "Un aperçu de l'ambiance Talos",
+    "description": "Des espaces lumineux, des activités variées et une atmosphère conviviale composent l'univers visuel du camp.",
+    "items": [
+      {
+        "title": "Exploration en forêt",
+        "caption": "Observer, marcher, chercher et partager en petit groupe.",
+        "alt": "Illustration d'enfants explorant une forêt"
+      },
+      {
+        "title": "Atelier créatif",
+        "caption": "Des espaces calmes pour fabriquer, imaginer et tester.",
+        "alt": "Illustration d'un atelier artistique pour enfants"
+      },
+      {
+        "title": "Pause nature",
+        "caption": "Des moments doux pour souffler et profiter de l'extérieur.",
+        "alt": "Illustration d'enfants au bord d'un lac"
+      },
+      {
+        "title": "Jeux d'équipe",
+        "caption": "Bouger, rire et coopérer tout au long de la journée.",
+        "alt": "Illustration d'enfants jouant au ballon sur un terrain"
+      }
+    ]
+  },
+  "faq": {
+    "eyebrow": "FAQ",
+    "title": "Les réponses que les parents demandent le plus souvent",
+    "description": "Une FAQ courte et utile pour comprendre rapidement le fonctionnement du camp avant de nous contacter.",
+    "items": [
+      {
+        "question": "Comment se déroule une journée type ?",
+        "answer": "La journée alterne activités dynamiques, temps de découverte, pause calme et ateliers pour garder un bon équilibre du matin à la fin d'après-midi."
+      },
+      {
+        "question": "Que faut-il prévoir pour venir au camp ?",
+        "answer": "Une tenue confortable, une gourde, un chapeau selon la météo et tout élément utile indiqué dans le dossier d'inscription."
+      },
+      {
+        "question": "Comment fonctionnent le dépôt anticipé et la récupération tardive ?",
+        "answer": "Ces options permettent une arrivée plus tôt ou un départ un peu plus tard, avec un accueil encadré et calme autour des horaires classiques."
+      },
+      {
+        "question": "Les activités en français et en anglais sont-elles accessibles à tous ?",
+        "answer": "Oui. L'approche reste progressive, naturelle et adaptée au niveau des enfants afin que chacun puisse participer avec confiance."
+      }
+    ]
+  },
+  "contact": {
+    "eyebrow": "Contact",
+    "title": "Préparer l'été en toute simplicité",
+    "description": "Vous pouvez nous écrire pour demander le dossier complet, signaler un besoin particulier ou réserver une place pour la saison.",
+    "detailCards": [
+      {
+        "type": "email",
+        "label": "Email",
+        "value": "contact@campstalos.com"
+      },
+      {
+        "type": "phone",
+        "label": "Téléphone",
+        "value": "+33 1 84 80 22 17"
+      },
+      {
+        "type": "response",
+        "label": "Réponse rapide",
+        "value": "Un appel permet d'obtenir une réponse immédiate."
+      }
+    ],
+    "callCta": "Appeler",
+    "callAriaLabel": "Appeler directement les Camps de Vacances Talos",
+    "form": {
+      "title": "Pré-inscription",
+      "description": "Laissez vos informations et nous revenons vers vous rapidement avec les détails utiles.",
+      "subject": "Nouvelle pré-inscription Camps de Vacances Talos",
+      "fields": {
+        "parentName": {
+          "label": "Nom du parent",
+          "placeholder": "Votre nom complet"
+        },
+        "childName": {
+          "label": "Prénom de l'enfant",
+          "placeholder": "Prénom de l'enfant"
+        },
+        "childAge": {
+          "label": "Âge de l'enfant",
+          "placeholder": "Âge"
+        },
+        "email": {
+          "label": "Adresse email",
+          "placeholder": "nom@email.com"
+        },
+        "phone": {
+          "label": "Téléphone",
+          "placeholder": "Numéro de téléphone"
+        },
+        "preferredProgram": {
+          "label": "Programme recherché",
+          "placeholder": "Choisir une option"
+        },
+        "message": {
+          "label": "Message",
+          "placeholder": "Parlez-nous de votre enfant, de vos attentes ou de vos contraintes."
+        }
+      },
+      "programOptions": [
+        {
+          "value": "full-week",
+          "label": "Semaine complète"
+        },
+        {
+          "value": "need-information",
+          "label": "Demande d'informations"
+        }
+      ],
+      "submit": "Envoyer la demande",
+      "submitting": "Envoi en cours...",
+      "successTitle": "Pré-inscription envoyée",
+      "success": "Merci, votre demande a bien été envoyée. Nous vous contactons très vite.",
+      "error": "L'envoi a échoué. Merci de réessayer ou de nous appeler directement."
+    }
+  },
+  "footer": {
+    "eyebrow": "Camp d'été",
+    "description": "Un site vitrine clair, moderne et rassurant pour accompagner la préparation des familles avant l'inscription.",
+    "navigationAriaLabel": "Navigation du pied de page",
+    "legal": "© 2026 Camps de Vacances Talos. Tous droits réservés."
+  }
+}
